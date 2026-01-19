@@ -1,0 +1,14 @@
+{
+  "name": "dodgy",
+  "description": "https://scrimba.com/intro-to-ai-engineering-c032/~01/s0d5e5od17/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
